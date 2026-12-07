@@ -262,6 +262,32 @@ function renderSettingsModal({ settings, tasbihs, modalError }) {
           </div>
         </div>
 
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">About</span>
+          <div class="rounded bg-light-surface-container-low dark:bg-dark-surface-container-low p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">App</span>
+              <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface text-right">Digital Tasbih Counter · v1.0.0</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-md">
+              <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Developer</span>
+              <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface text-right">Md. Rezwan Saki Alin</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant shrink-0">Website</span>
+              <a
+                href="https://www.alinsworld.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-gutter-xs font-body text-body-md text-light-primary dark:text-dark-primary hover:underline text-right whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary rounded-sm"
+              >
+                <span>https://www.alinsworld.com/</span>
+                <span class="material-symbols-outlined text-label-md shrink-0" aria-hidden="true">open_in_new</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
         ${
           modalError
             ? `<p class="font-body text-body-md text-light-error dark:text-dark-error">${escapeHtml(modalError)}</p>`

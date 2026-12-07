@@ -108,7 +108,7 @@ function renderLoadingShell() {
     <div class="min-h-screen max-w-md mx-auto flex flex-col items-center justify-center gap-gutter-md px-page-margin bg-light-surface dark:bg-dark-surface">
       <div class="w-10 h-10 rounded-full border-4 border-light-surface-container-high dark:border-dark-surface-container-high border-t-light-primary dark:border-t-dark-primary animate-spin" role="status" aria-label="Loading"></div>
       <div class="text-center flex flex-col gap-gutter-xs">
-        <p class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Sakina</p>
+        <p class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Digital Tasbih Counter</p>
         <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Preparing your Tasbih counter…</p>
       </div>
     </div>

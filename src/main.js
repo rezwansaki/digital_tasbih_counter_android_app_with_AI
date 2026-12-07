@@ -17,14 +17,14 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
 
   window.addEventListener('pagehide', () => {
     void persistDatabase().catch((error) => {
-      console.error('[SakinaDB] Failed to persist database on pagehide:', error);
+      console.error('[TasbihDB] Failed to persist database on pagehide:', error);
     });
   });
 
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') {
       void persistDatabase().catch((error) => {
-        console.error('[SakinaDB] Failed to persist database on background:', error);
+        console.error('[TasbihDB] Failed to persist database on background:', error);
       });
     }
   });

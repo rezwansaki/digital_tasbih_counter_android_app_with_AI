@@ -58,12 +58,12 @@ export function renderHeaderBar({
 
   return `
     <header class="px-page-margin pt-[calc(1.5rem+env(safe-area-inset-top))] pb-gutter-sm flex items-center justify-between gap-gutter-md">
-      <div class="flex flex-col">
+      <div class="flex flex-col min-w-0">
         <h1 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">${escapeHtml(title)}</h1>
         <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">${escapeHtml(subtitle)}</p>
       </div>
 
-      <div class="flex items-center gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm shrink-0">
         <div class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant/40 dark:border-dark-outline-variant/40">
           <span ${badgeId ? `id="${escapeHtml(badgeId)}"` : ''} class="font-label text-label-md text-light-primary dark:text-dark-primary tabular-nums">${escapeHtml(badgeText)}</span>
         </div>

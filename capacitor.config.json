@@ -1,6 +1,6 @@
 {
-  "appId": "com.sakina.tasbih",
-  "appName": "Sakina Tasbih",
+  "appId": "com.digital.tasbih",
+  "appName": "Digital Tasbih Counter",
   "webDir": "dist",
   "server": {
     "androidScheme": "https"

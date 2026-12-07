@@ -1,6 +1,14 @@
-# Sakina Tasbih
+# Digital Tasbih Counter
 
-**Sakina Tasbih** is a digital Tasbih counter Android application designed to provide a simple, peaceful, and user-friendly experience for daily Dhikr.
+**Digital Tasbih Counter** is a digital Tasbih counter Android application designed to provide a simple, peaceful, and user-friendly experience for daily Dhikr.
+
+| Home Screen (Light) | Home Screen (Dark) |
+|---|---|
+| ![Home Light](./Screenshots/home-light.png) | ![Home Dark](./Screenshots/home-dark.png) |
+
+| History Screen | Settings & About |
+|---|---|
+| ![History](./Screenshots/history.png) | ![Settings About](./Screenshots/settings-about.png) |
 
 ## Features
 
@@ -14,6 +22,16 @@
 - Offline Support
 - Local Data Storage
 
+## Screenshots
+
+| Home (Light Mode) | Home (Dark Mode) |
+|---|---|
+| ![Home Screen Light Mode](./Screenshots/home-light.png) | ![Home Screen Dark Mode](./Screenshots/home-dark.png) |
+
+| History | Settings & About |
+|---|---|
+| ![History Screen](./Screenshots/history.png) | ![Settings and About Modal](./Screenshots/settings-about.png) |
+
 ## Technology Stack
 
 - **Frontend:** HTML, CSS, JavaScript
@@ -24,12 +42,18 @@
 - **Icons:** Material Symbols
 - **Fonts:** Noto Sans, Noto Serif, Spline Sans Mono
 
+## Development Tools
+
+- **AI Development Tool:** Google Antigravity
+- **UI/UX Design Tool:** Google Stitch
+- **AI Assistant:** ChatGPT
+
 ## Project Information
 
 | Item | Details |
 |---|---|
-| App Name | Sakina Tasbih |
-| Package ID | `com.sakina.tasbih` |
+| App Name | Digital Tasbih Counter |
+| Package ID | `com.digital.tasbih` |
 | Project Type | Android Application |
 | Version | 1.0.0 |
 | License | Not specified |
@@ -96,7 +120,7 @@ digital_tasbih_counter_android_app_with_AI/
 ├── index.html
 ├── package.json
 ├── package-lock.json
-├── capacitor.config.ts
+├── capacitor.config.json
 ├── vite.config.js
 └── .gitignore
 ```
@@ -111,7 +135,8 @@ The database stores Tasbih items, counting history, and application settings.
 
 ## Developer
 
-**Md. Rezwan Saki Alin**
+- **Name:** Md. Rezwan Saki Alin
+- **Website:** https://www.alinsworld.com/
 
 ---
 

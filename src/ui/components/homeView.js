@@ -30,8 +30,8 @@ export function renderHomeView({ tasbihs, activeTasbih, isDark }) {
   });
 
   const headerHtml = renderHeaderBar({
-    title: 'Sakina',
-    subtitle: 'Digital Tasbih',
+    title: 'Digital Tasbih Counter',
+    subtitle: 'Daily Dhikr',
     badgeText: `Cycle ${cycle}`,
     badgeId: 'cycle-badge',
     isDark,

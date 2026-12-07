@@ -1,7 +1,7 @@
 {
-  "name": "sakina-tasbih",
+  "name": "digital-tasbih-counter",
   "version": "1.0.0",
-  "description": "Sakina Digital Tasbih Counter Android App",
+  "description": "Digital Tasbih Counter Android Application",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -12,7 +12,7 @@
     "postinstall": "npm run copy:wasm"
   },
   "keywords": [],
-  "author": "",
+  "author": "Md. Rezwan Saki Alin",
   "license": "ISC",
   "type": "module",
   "private": true,

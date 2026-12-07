@@ -9,10 +9,10 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace "com.sakina.tasbih"
+    namespace "com.digital.tasbih"
     compileSdk rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.sakina.tasbih"
+        applicationId "com.digital.tasbih"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

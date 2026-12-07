@@ -1,4 +1,4 @@
-package com.sakina.tasbih;
+package com.digital.tasbih;
 
 import com.getcapacitor.BridgeActivity;
 
